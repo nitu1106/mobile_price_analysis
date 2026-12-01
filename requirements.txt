@@ -1,0 +1,1 @@
+streamlit\npandas\nscikit-learn\nmatplotlib\nseaborn\n
