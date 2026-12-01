@@ -46,3 +46,6 @@ if submit:
     st.bar_chart(pd.DataFrame({"Probability": model.predict_proba(row)[0]}, index=model.classes_))
 
 st.info("This app is ready to be deployed from a GitHub repository using Streamlit Community Cloud.")
+
+
+#https://mobilepriceanalysis-7tfchejfhvbhxkgbssxnxp.streamlit.app/        -> link for app
