@@ -1,0 +1,5 @@
+2026-12-02 18:15:44,146 | INFO | Data loaded: 2000 rows, 0.0425 seconds
+2026-12-02 18:15:44,531 | INFO | Model trained in 0.3697 seconds
+2026-12-02 18:16:40,913 | INFO | Prediction completed: result=1, time=0.040311 seconds
+2026-12-02 18:36:27,962 | INFO | Data loaded: 2000 rows, 0.0289 seconds
+2026-12-02 18:36:28,253 | INFO | Model trained in 0.2782 seconds

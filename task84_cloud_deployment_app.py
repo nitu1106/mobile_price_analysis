@@ -49,3 +49,4 @@ st.info("This app is ready to be deployed from a GitHub repository using Streaml
 
 
 #https://mobilepriceanalysis-7tfchejfhvbhxkgbssxnxp.streamlit.app/        -> link for app
+
